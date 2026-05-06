@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pro Developer Portfolio">
+    <title>Pro Developer | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Fira+Code:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <nav id="navbar">
+        <div class="nav-content">
+            <div class="logo">&lt;Dev/&gt;</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content reveal">
+                <p class="greeting">Hi there, I'm</p>
+                <h1 class="glitch" data-text="Nancy Gupta">Nancy Gupta</h1>
+                <h2 class="subtitle typing-text"></h2>
+                <p class="hero-desc">I'm a passionate web developer and AI enthusiast focused on creating interactive web applications, AI-integrated solutions, and beautiful user experiences.</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn primary">View My Work</a>
+                    <a href="#" class="btn secondary">Download Resume</a>
+                </div>
+            </div>
+            <div class="hero-image reveal">
+                <div class="code-window">
+                    <div class="window-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="window-body">
+                        <pre><code><span class="keyword">const</span> developer = {
+  name: <span class="string">'Nancy Gupta'</span>,
+  education: <span class="string">'B.Tech CSE (2021-25)'</span>,
+  status: <span class="string">'Web Developer Intern'</span>,
+  skills: [<span class="string">'Python'</span>, <span class="string">'React.js'</span>, <span class="string">'MongoDB'</span>]
+};</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <h2 class="section-title reveal">About Me</h2>
+            <div class="about-content reveal">
+                <div class="about-text">
+                    <p>I am a Computer Science and Engineering student at Ajay Kumar Garg Engineering College (Batch of 2025). I specialize in web development and integrating AI into software solutions. I recently worked as a Web Developer Intern at SkillCraft Technology and CodSoft, where I built responsive and scalable applications.</p>
+                    <p>My technical toolkit includes Python, React.js, Express.js, MongoDB, and various AI technologies like Claude AI and OpenAI API. I'm constantly learning and love taking on challenging projects.</p>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>2</h3>
+                        <p>Web Dev Internships</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>4+</h3>
+                        <p>Projects Built</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills">
+            <h2 class="section-title reveal">My Arsenal</h2>
+            <div class="skills-grid reveal">
+                <div class="skill-card">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+                    <span>HTML5</span>
+                </div>
+                <div class="skill-card">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
+                    <span>CSS3</span>
+                </div>
+                <div class="skill-card">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+                    <span>JavaScript</span>
+                </div>
+                <div class="skill-card">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+                    <span>React</span>
+                </div>
+                <div class="skill-card">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+                    <span>Python</span>
+                </div>
+                <div class="skill-card">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+                    <span>Git GitHub</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <h2 class="section-title reveal">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card reveal">
+                    <div class="project-img placeholder-1">
+                        <span>AI Content Generator</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>AI Content Generator</h3>
+                        <p>A web application leveraging Claude AI for text summarization and content generation. Automates summarizing text and generating content based on user input.</p>
+                        <div class="tech-stack">
+                            <span>Python</span>
+                            <span>Claude AI</span>
+                            <span>Prompt Eng.</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn small">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-img placeholder-2">
+                        <span>AI Chatbot</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Intelligent AI Chatbot</h3>
+                        <p>An AI chatbot using OpenAI API and HuggingFace models for natural language interaction. Implemented prompt engineering techniques to generate accurate responses with LangChain.</p>
+                        <div class="tech-stack">
+                            <span>Python</span>
+                            <span>OpenAI API</span>
+                            <span>LangChain</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn small">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-img placeholder-1">
+                        <span>Tourist Website</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Full-Stack Tourist Website</h3>
+                        <p>A user-friendly travel information site with React components for destinations and itineraries, powered by a Node.js and Express API with MongoDB integration.</p>
+                        <div class="tech-stack">
+                            <span>React.js</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn small">View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2 class="section-title reveal">Let's Connect</h2>
+            <div class="contact-content reveal">
+                <p>I'm currently open for new opportunities or exciting projects. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                <a href="mailto:nancyguptang7298153@gmail.com" class="btn primary huge">Say Hello</a>
+
+                <div class="social-links">
+                    <a href="https://github.com/NancyGupta-9" target="_blank" title="GitHub"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub"></a>
+                    <a href="#" title="LinkedIn"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn"></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Designed and  Built with 💖 and Code</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
